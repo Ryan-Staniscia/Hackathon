@@ -1,0 +1,98 @@
+.conteiner-topo {
+    margin-top: 12%;
+}
+
+body {
+    background-image: url(/midia/cofreedit.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    perspective: 1000px;
+    height: 80vh;
+}
+
+h1 {
+    text-align: center;
+    font-family: monospace;
+    position: relative;
+    display: inline-block;
+    justify-content: center;
+    margin-left: 49%;
+    margin-top: 7%;
+    box-sizing: border-box;
+    box-shadow: 0 10px 2px rgba(0,0,0,0.2);
+
+}
+
+h3 {
+    font-family: cursive;
+    font-size: medium;
+}
+
+#log {
+    margin-left: 36.5%;
+    top: 32.4%;
+    position: absolute;
+}
+
+#sen {
+    margin-left: 36%;
+    top: 39%;
+    position: absolute;
+
+}
+
+#login {
+    margin-left: 45%;
+    position: relative;
+    padding: 2px;
+    width: 14.50%;
+    justify-content: center;
+    align-items: center;
+}
+
+#senha {
+    margin-left: 43.3%;
+    margin-top: 1%;
+    position: relative;
+}
+
+button {
+    margin-left: 45%;
+    margin-top: 1%;
+    font-family: monospace;
+    color: whitesmoke;
+    width: 15%;
+    padding: 0.3%;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+button:hover {
+    transform: scale(1.1);
+    background-color: rgb(253, 0, 0) !important;
+}
+#cripto {
+    background-color: #11b489;
+}
+#descripto {
+    background-color: #00584a;
+}
+
+
+#resultado {
+    text-align: center;
+    margin-top: 1%;
+    color: #39FF14;
+}
+
+.conteiner-login {
+    transform: translateZ(-400px) scale(0.5);
+    opacity: 0;
+
+    transition: all 0.8s ease;
+}
+
+.conteiner-login.ativo {
+    transform: translateZ(0) scale(1);
+    opacity: 1;
+}
